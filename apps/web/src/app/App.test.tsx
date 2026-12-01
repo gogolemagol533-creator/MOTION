@@ -1,12 +1,21 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import App from './App';
 
-describe('Foundation app', () => {
-  it('renders the MOTION foundation landing content', () => {
+describe('MOTION homepage', () => {
+  it('renders the hero, product collection and story sections', () => {
     render(<App />);
-    expect(screen.getByRole('main')).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Technology.In motion.');
-    expect(screen.getByText('FOUNDATION SYSTEM INITIALIZED')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Technologyin its element.');
+    expect(screen.getByRole('heading', { name: /objects of everyday wonder/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /less, but better chosen/i })).toBeInTheDocument();
+  });
+
+  it('allows saving a product and adding an item to the bag', () => {
+    render(<App />);
+    const saveButton = screen.getByRole('button', { name: 'Save Aural Studio' });
+    fireEvent.click(saveButton);
+    expect(screen.getByRole('button', { name: 'Remove Aural Studio from saved' })).toHaveAttribute('aria-pressed', 'true');
+    fireEvent.click(screen.getByRole('button', { name: 'Add to bag' }));
+    expect(screen.getByRole('button', { name: 'Shopping bag, 1 items' })).toBeInTheDocument();
   });
 });
