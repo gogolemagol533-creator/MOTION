@@ -42,7 +42,8 @@
 .sectionHeader { display:flex; justify-content:space-between; align-items:end; margin-bottom:44px; }
 .sectionHeader h2, .story h2, .journal h2 { font-size:clamp(44px,6vw,82px); line-height:.95; letter-spacing:-.065em; font-weight:450; margin:0; }
 .textLink { font-size:11px; color:#d5c6ab; padding-bottom:8px; border-bottom:1px solid #b59a6c; }
-.productCard { min-width:0; }\n.productGrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.productCard { min-width:0; }
+.productGrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
 .productVisual { aspect-ratio:4/4.7; position:relative; overflow:hidden; display:grid; place-items:center; background:#252420; }
 .productNumber { position:absolute; top:20px; left:20px; font-size:9px; color:#b2aca2; letter-spacing:.12em; z-index:2; }
 .saveButton { position:absolute; top:14px; right:14px; border:1px solid rgba(255,255,255,.22); background:rgba(20,20,19,.3); backdrop-filter:blur(8px); width:34px; height:34px; border-radius:50%; color:#f1ece2; cursor:pointer; font-size:18px; z-index:3; }
