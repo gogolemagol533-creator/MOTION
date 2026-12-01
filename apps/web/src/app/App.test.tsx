@@ -15,7 +15,7 @@ describe('MOTION homepage', () => {
     const saveButton = screen.getByRole('button', { name: 'Save Aural Studio' });
     fireEvent.click(saveButton);
     expect(screen.getByRole('button', { name: 'Remove Aural Studio from saved' })).toHaveAttribute('aria-pressed', 'true');
-    fireEvent.click(screen.getByRole('button', { name: 'Add to bag' }));
+    fireEvent.click(screen.getAllByRole('button', { name: 'Add to bag' })[0]);
     expect(screen.getByRole('button', { name: 'Shopping bag, 1 items' })).toBeInTheDocument();
   });
 });
