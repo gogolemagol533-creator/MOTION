@@ -1,7 +1,7 @@
 # MOTION — Project Status
 
 ## Current phase
-**PHASE 02 — Motion & Interaction Engine**
+**PHASE 02 — Motion & Interaction Engine (implementation complete; CI validation pending)**
 
 ## Completed phases
 - PHASE 00 — Discovery & Project Blueprint
@@ -20,17 +20,24 @@
 - [x] ESLint flat configuration and TypeScript lint dependencies added
 - [x] Phase 01 design system documentation
 - [x] GitHub Actions validation workflow added (Node 22; install, typecheck, lint, test, build)
-- [x] CI workflow reviewed: successful run #8
-- [ ] Lockfile generated/committed (reproducibility follow-up; CI currently uses npm install)
-- [x] Typecheck/build/lint/test confirmed green in GitHub Actions
+- [x] CI validation success reviewed and recorded
 - [x] Test setup issue resolved: use jest-dom Vitest integration
 
+## Phase 02 progress
+- [x] Motion timing/easing/stagger tokens added
+- [x] GSAP preset utilities (fade/rise/scale/slide)
+- [x] Reactive reduced-motion hook
+- [x] MotionReveal component with ScrollTrigger and lifecycle cleanup
+- [x] MotionPageTransition wrapper
+- [x] Motion API barrel exports
+- [x] Phase 02 documentation added
+- [x] Motion unit and component tests added
+- [ ] CI validation pending
+
 ## Current known limitations
-- Source files and configuration were committed remotely and fetched for verification; no local clone/runtime is available in this session.
-- CI uses npm install; lockfile generation and committing remain a reproducibility follow-up.
-- Design system is foundational, not complete. Further primitives will be introduced as required by pages.
-- The initial test suite is limited to Button behavior; broader component and visual testing is pending.
-- No npm lockfile exists yet.
+- Source files and configuration are committed remotely and verified through GitHub; local clone/runtime is not available in this session.
+- CI currently uses npm install; lockfile generation/commit remains a reproducibility follow-up.
+- Phase 02 is not considered closed until all CI checks pass and any failures are fixed.
 
 ## Technical decisions
 - Frontend: React + TypeScript + Vite
@@ -42,4 +49,5 @@
 - Shared contracts/validation: TypeScript + Zod (later phases)
 
 ## Next tasks
-1. PHASE 02 — Motion & Interaction Engine: define motion tokens, reusable reveal/transition primitives, GSAP integration strategy, reduced-motion safeguards, and performance tests.
+1. Validate Phase 02 via GitHub Actions; fix any issues.
+2. PHASE 03 — Homepage / Cinematic Experience after Phase 02 gate passes.
