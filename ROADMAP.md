@@ -4,8 +4,8 @@
 |---|---|---|
 | 00 | Discovery & Project Blueprint | Complete |
 | 01 | Foundation & Design System | Complete (CI green) |
-| 02 | Motion & Interaction Engine | Implementation complete; CI pending |
-| 03 | Homepage / Cinematic Experience | Pending |
+| 02 | Motion & Interaction Engine | Complete (CI green, run #28) |
+| 03 | Homepage / Cinematic Experience | In progress; CI pending |
 | 04 | 3D Product Engine | Pending |
 | 05 | Product Catalog | Pending |
 | 06 | Product Detail | Pending |
