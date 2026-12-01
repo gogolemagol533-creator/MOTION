@@ -1,5 +1,3 @@
-import type { TweenVars } from 'gsap';
-
 export type MotionPreset = 'fade' | 'rise' | 'scale' | 'slide';
 
 export const motionTokens = {
@@ -8,7 +6,7 @@ export const motionTokens = {
   stagger: { tight: 0.045, standard: 0.08, spacious: 0.12 },
 } as const;
 
-export const motionPresetFrom = (preset: MotionPreset): TweenVars => {
+export const motionPresetFrom = (preset: MotionPreset) => {
   switch (preset) {
     case 'rise':
       return { opacity: 0, y: 28, duration: motionTokens.duration.standard, ease: motionTokens.ease.enter };
