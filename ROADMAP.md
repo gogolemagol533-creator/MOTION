@@ -1,0 +1,26 @@
+# MOTION Roadmap
+
+| Phase | Name | Status |
+|---|---|---|
+| 00 | Discovery & Project Blueprint | Planning completed |
+| 01 | Foundation & Design System | In progress |
+| 02 | Motion & Interaction Engine | Pending |
+| 03 | Homepage / Cinematic Experience | Pending |
+| 04 | 3D Product Engine | Pending |
+| 05 | Product Catalog | Pending |
+| 06 | Product Detail | Pending |
+| 07 | Search System | Pending |
+| 08 | Compare Products | Pending |
+| 09 | Wishlist | Pending |
+| 10 | Shopping Cart | Pending |
+| 11 | Checkout | Pending |
+| 12 | Authentication & Account | Pending |
+| 13 | Backend & Database | Pending |
+| 14 | Admin Dashboard | Pending |
+| 15 | Responsive & Mobile Experience | Pending |
+| 16 | SEO & Accessibility | Pending |
+| 17 | QA & Performance | Pending |
+| 18 | Deployment & Production | Pending |
+
+## Phase gates
+A phase is complete only after implementation, review, tests, fixes, and a brief report. Documentation or scaffolding alone does not close a phase.
