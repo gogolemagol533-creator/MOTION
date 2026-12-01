@@ -19,7 +19,7 @@
 - [x] ESLint flat configuration and TypeScript lint dependencies added
 - [x] Phase 01 design system documentation
 - [x] GitHub Actions validation workflow added (Node 22; install, typecheck, lint, test, build)
-- [ ] CI workflow result reviewed
+- [ ] CI workflow result reviewed (Actions run/check status not retrievable with current connector)
 - [ ] Dependencies installed and lockfile generated/committed
 - [ ] Typecheck/build/lint/test confirmed green
 - [ ] Any issues found by execution resolved
