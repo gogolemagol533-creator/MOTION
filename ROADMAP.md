@@ -2,9 +2,9 @@
 
 | Phase | Name | Status |
 |---|---|---|
-| 00 | Discovery & Project Blueprint | Planning completed |
-| 01 | Foundation & Design System | In progress |
-| 02 | Motion & Interaction Engine | Pending |
+| 00 | Discovery & Project Blueprint | Complete |
+| 01 | Foundation & Design System | Complete (CI green) |
+| 02 | Motion & Interaction Engine | Implementation complete; CI pending |
 | 03 | Homepage / Cinematic Experience | Pending |
 | 04 | 3D Product Engine | Pending |
 | 05 | Product Catalog | Pending |
