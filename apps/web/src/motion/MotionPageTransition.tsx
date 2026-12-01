@@ -16,7 +16,9 @@ export function MotionPageTransition({ children, className, ...props }: HTMLAttr
       ease: 'power2.out',
       clearProps: 'transform',
     });
-    return () => tween.kill();
+    return () => {
+      tween.kill();
+    };
   }, [reduced]);
 
   return <div ref={ref} className={className} {...props}>{children}</div>;
