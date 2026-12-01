@@ -18,16 +18,18 @@
 - [x] Vitest + Testing Library setup and Button test cases added
 - [x] ESLint flat configuration and TypeScript lint dependencies added
 - [x] Phase 01 design system documentation
-- [ ] Dependencies installed locally
-- [ ] Typecheck/build/lint/test executed
+- [x] GitHub Actions validation workflow added (Node 22; install, typecheck, lint, test, build)
+- [ ] CI workflow result reviewed
+- [ ] Dependencies installed and lockfile generated/committed
+- [ ] Typecheck/build/lint/test confirmed green
 - [ ] Any issues found by execution resolved
-- [ ] Lockfile generated and committed
 
 ## Current known limitations
-- Remote files were created and fetched for verification, but no local clone or runtime was available in this session. npm install, build, typecheck, lint, and tests are **not executed yet**.
+- Source files and configuration were committed remotely and fetched for verification; a local project runtime is not available in this session.
+- The GitHub Actions workflow was added to run the validation commands automatically on pushes, pull requests, or manual dispatch. Its result has not yet been reviewed here.
 - Design system is foundational, not complete. Further primitives will be introduced as required by pages.
 - The initial test suite is limited to Button behavior; broader component and visual testing is pending.
-- No local npm lockfile exists yet.
+- No npm lockfile exists yet.
 
 ## Technical decisions
 - Frontend: React + TypeScript + Vite
@@ -39,8 +41,8 @@
 - Shared contracts/validation: TypeScript + Zod (later phases)
 
 ## Next tasks
-1. Clone the repository locally and run npm install.
-2. Execute typecheck, build, lint, and tests.
-3. Fix any issues discovered during execution.
+1. Review the GitHub Actions validation run.
+2. If CI passes, arrange local dependency install/lockfile generation or adopt a reproducible lockfile strategy.
+3. If CI fails, inspect logs and patch the issues.
 4. Refine base tokens/components if validation suggests changes.
 5. Close PHASE 01 only after verification, then begin PHASE 02.
