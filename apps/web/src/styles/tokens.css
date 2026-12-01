@@ -1,0 +1,44 @@
+:root {
+  color-scheme: dark;
+  --motion-color-background: #111111;
+  --motion-color-surface: #191919;
+  --motion-color-surface-raised: #222222;
+  --motion-color-text: #f1efeb;
+  --motion-color-muted: #92918e;
+  --motion-color-subtle: #5b5a58;
+  --motion-color-border: rgba(255, 255, 255, 0.12);
+  --motion-color-accent: #b89a62;
+  --motion-color-accent-soft: #d0b98c;
+
+  --motion-font-sans: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --motion-font-display: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --motion-space-1: 4px;
+  --motion-space-2: 8px;
+  --motion-space-3: 12px;
+  --motion-space-4: 16px;
+  --motion-space-5: 24px;
+  --motion-space-6: 32px;
+  --motion-space-7: 48px;
+  --motion-space-8: 64px;
+  --motion-space-9: 96px;
+
+  --motion-container-width: 1440px;
+  --motion-container-gutter: clamp(20px, 5vw, 80px);
+
+  --motion-radius-xs: 2px;
+  --motion-radius-sm: 4px;
+  --motion-radius-md: 8px;
+  --motion-radius-lg: 12px;
+
+  --motion-duration-fast: 140ms;
+  --motion-duration-base: 240ms;
+  --motion-duration-slow: 500ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --motion-ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --motion-breakpoint-sm: 480px;
+  --motion-breakpoint-md: 768px;
+  --motion-breakpoint-lg: 1024px;
+  --motion-breakpoint-xl: 1440px;
+}
