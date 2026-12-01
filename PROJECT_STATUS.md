@@ -1,11 +1,12 @@
 # MOTION — Project Status
 
 ## Current phase
-**PHASE 02 — Motion & Interaction Engine (implementation complete; CI validation pending)**
+**PHASE 03 — Homepage / Cinematic Experience (implementation in progress; CI validation pending)**
 
 ## Completed phases
 - PHASE 00 — Discovery & Project Blueprint
 - PHASE 01 — Foundation & Design System (CI green)
+- PHASE 02 — Motion & Interaction Engine (CI green, run #28)
 
 ## Phase 01 progress
 - [x] Repository and main branch verified
@@ -14,30 +15,35 @@
 - [x] Global CSS and design tokens
 - [x] Responsive typography/layout starter
 - [x] Reduced-motion and focus-visible accessibility defaults
-- [x] Reusable Button primitive (variants, sizes, disabled, native type)
-- [x] Reusable Container primitive
-- [x] Vitest + Testing Library setup and Button test cases added
-- [x] ESLint flat configuration and TypeScript lint dependencies added
-- [x] Phase 01 design system documentation
-- [x] GitHub Actions validation workflow added (Node 22; install, typecheck, lint, test, build)
+- [x] Reusable Button and Container primitives
+- [x] Vitest + Testing Library setup
+- [x] ESLint and GitHub Actions validation workflow
 - [x] CI validation success reviewed and recorded
-- [x] Test setup issue resolved: use jest-dom Vitest integration
 
 ## Phase 02 progress
-- [x] Motion timing/easing/stagger tokens added
-- [x] GSAP preset utilities (fade/rise/scale/slide)
+- [x] Motion timing/easing/stagger tokens
+- [x] GSAP preset utilities
 - [x] Reactive reduced-motion hook
 - [x] MotionReveal component with ScrollTrigger and lifecycle cleanup
 - [x] MotionPageTransition wrapper
-- [x] Motion API barrel exports
-- [x] Phase 02 documentation added
-- [x] Motion unit and component tests added
+- [x] Unit and component tests
+- [x] CI run #28 passed (install, typecheck, lint, test, production build)
+
+## Phase 03 progress
+- [x] Responsive storefront header/navigation
+- [x] Cinematic hero section with typographic hierarchy and CSS-generated abstract artwork
+- [x] Category discovery links
+- [x] Featured product grid with CSS-only product mock visuals
+- [x] Product save/unsave interactions
+- [x] Add-to-bag interaction and bag counter
+- [x] Editorial brand story and journal section
+- [x] Homepage test coverage for render and interactions
 - [ ] CI validation pending
 
 ## Current known limitations
-- Source files and configuration are committed remotely and verified through GitHub; local clone/runtime is not available in this session.
-- CI currently uses npm install; lockfile generation/commit remains a reproducibility follow-up.
-- Phase 02 is not considered closed until all CI checks pass and any failures are fixed.
+- Local clone/runtime is not available in this session; validations are performed through GitHub Actions.
+- Product artwork is intentionally CSS-generated placeholder styling, not final product photography or 3D assets.
+- Cart and saved products are currently UI-only state and are not persisted.
 
 ## Technical decisions
 - Frontend: React + TypeScript + Vite
@@ -46,8 +52,9 @@
 - State: Zustand only when application state is needed
 - API: Node.js + Express + TypeScript (later phases)
 - Data: PostgreSQL + Prisma (later phases)
-- Shared contracts/validation: TypeScript + Zod (later phases)
 
 ## Next tasks
-1. Validate Phase 02 via GitHub Actions; fix any issues.
-2. PHASE 03 — Homepage / Cinematic Experience after Phase 02 gate passes.
+1. Validate Phase 03 via GitHub Actions and fix failures.
+2. Review responsive/accessibility details.
+3. Close Phase 03 only after the CI gate passes.
+4. Proceed to PHASE 04 — 3D Product Engine after approval.
