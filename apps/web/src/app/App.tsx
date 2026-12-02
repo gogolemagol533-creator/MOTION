@@ -1,12 +1,13 @@
 import { useState } from 'react';
 import { MotionReveal } from '../motion';
+import { ProductViewer } from '../product3d';
 import styles from './App.module.css';
 
 const products = [
   { id: '01', name: 'Aural Studio', category: 'Wireless headphones', price: '$349', tag: 'Sound, refined', tone: 'headphones' },
   { id: '02', name: 'Arc Phone', category: 'Smartphone', price: '$899', tag: 'Everyday, elevated', tone: 'phone' },
   { id: '03', name: 'Tempo Watch', category: 'Smart watch', price: '$429', tag: 'Time in your hands', tone: 'watch' },
-];
+] as const;
 
 const categories = ['Audio', 'Phones', 'Wearables', 'Accessories'];
 
@@ -68,7 +69,7 @@ export default function App() {
             <article className={styles.productCard} key={product.id}>
               <div className={`${styles.productVisual} ${styles[product.tone]}`}>
                 <span className={styles.productNumber}>{product.id} / FEATURED</span>
-                <div className={styles.productShape} aria-hidden="true" />
+                <ProductViewer model={product.tone} />
                 <button className={styles.saveButton} type="button" aria-pressed={saved.includes(product.id)} aria-label={saved.includes(product.id) ? `Remove ${product.name} from saved` : `Save ${product.name}`} onClick={() => toggleSaved(product.id)}>{saved.includes(product.id) ? '♥' : '♡'}</button>
               </div>
               <div className={styles.productInfo}>

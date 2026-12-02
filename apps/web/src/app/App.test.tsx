@@ -10,6 +10,7 @@ describe('MOTION homepage', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Technology\s*in its element\./);
     expect(screen.getByRole('heading', { name: /objects of everyday wonder/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /less, but better chosen/i })).toBeInTheDocument();
+    expect(screen.getAllByTestId('product-viewer')).toHaveLength(3);
   });
 
   it('allows saving a product and adding an item to the bag', () => {

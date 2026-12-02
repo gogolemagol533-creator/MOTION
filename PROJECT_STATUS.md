@@ -1,7 +1,7 @@
 # MOTION — Project Status
 
 ## Current phase
-**PHASE 03 — Homepage / Cinematic Experience (complete; CI green)**
+**PHASE 04 — 3D Product Engine (implementation committed; CI validation pending)**
 
 ## Completed phases
 - PHASE 00 — Discovery & Project Blueprint
@@ -56,3 +56,18 @@
 
 ## Next phase
 PHASE 04 — 3D Product Engine.
+
+## Phase 04 progress
+- [x] Typed product model registry (headphones, phone, watch)
+- [x] Procedural Three.js product geometry and studio lighting
+- [x] Reusable ProductViewer with drag and keyboard rotation
+- [x] Reset-view control and accessible viewer labels
+- [x] Reduced-motion-aware optional auto-rotation (off by default)
+- [x] Demand-driven rendering, resize handling and resource cleanup
+- [x] CSS fallback for environments without WebGL
+- [x] Homepage featured cards integrated with 3D product viewers
+- [x] Model registry, geometry and viewer fallback tests added
+- [ ] GitHub Actions typecheck, lint, tests and production build green on final Phase 04 commit
+
+## Current phase
+Phase 04 implementation is committed; do not mark complete until the final CI run passes.

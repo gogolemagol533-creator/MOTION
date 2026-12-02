@@ -112,3 +112,6 @@
 @media (prefers-reduced-motion: reduce) {
   .cta span, .categoryGrid a b, .productShape { transition:none; }
 }
+
+/* The 3D viewer owns its own canvas, controls and WebGL fallback inside each product visual. */
+.productVisual { isolation: isolate; }
