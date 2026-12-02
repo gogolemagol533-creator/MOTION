@@ -11,6 +11,19 @@ describe('MOTION homepage', () => {
     expect(screen.getByRole('heading', { name: /objects of everyday wonder/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /less, but better chosen/i })).toBeInTheDocument();
     expect(screen.getAllByTestId('product-viewer')).toHaveLength(3);
+    expect(screen.getAllByRole('article')).toHaveLength(6);
+  });
+
+  it('filters and searches the catalog and displays an empty state', () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: 'Audio' }));
+    expect(screen.getAllByRole('article')).toHaveLength(2);
+    fireEvent.click(screen.getByRole('button', { name: 'All' }));
+    fireEvent.change(screen.getByRole('searchbox', { name: /search collection/i }), { target: { value: 'Tempo' } });
+    expect(screen.getAllByRole('article')).toHaveLength(1);
+    expect(screen.getByRole('heading', { name: 'Tempo Watch' })).toBeInTheDocument();
+    fireEvent.change(screen.getByRole('searchbox', { name: /search collection/i }), { target: { value: 'unknown item' } });
+    expect(screen.getByRole('status')).toHaveTextContent(/no objects found/i);
   });
 
   it('allows saving a product and adding an item to the bag', () => {

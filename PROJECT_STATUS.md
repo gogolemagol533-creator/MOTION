@@ -1,13 +1,14 @@
 # MOTION — Project Status
 
 ## Current phase
-**PHASE 04 — 3D Product Engine (implementation committed; CI validation pending)**
+**PHASE 05 — Product Catalog (implementation committed; CI validation pending)**
 
 ## Completed phases
 - PHASE 00 — Discovery & Project Blueprint
 - PHASE 01 — Foundation & Design System (CI green)
 - PHASE 02 — Motion & Interaction Engine (CI green, run #28)
 - PHASE 03 — Homepage / Cinematic Experience (CI green, run #46893307849)
+- PHASE 04 — 3D Product Engine (CI green, run #46895839134, commit 16c4332)
 
 ## Phase 01 progress
 - [x] Repository and main branch verified
@@ -55,7 +56,7 @@
 - Data: PostgreSQL + Prisma (later phases)
 
 ## Next phase
-PHASE 04 — 3D Product Engine.
+PHASE 05 — Product Catalog.
 
 ## Phase 04 progress
 - [x] Typed product model registry (headphones, phone, watch)
@@ -67,7 +68,17 @@ PHASE 04 — 3D Product Engine.
 - [x] CSS fallback for environments without WebGL
 - [x] Homepage featured cards integrated with 3D product viewers
 - [x] Model registry, geometry and viewer fallback tests added
-- [ ] GitHub Actions typecheck, lint, tests and production build green on final Phase 04 commit
+- [x] GitHub Actions run #46895839134 passed on final Phase 04 commit: install, typecheck, lint, tests and production build
 
-## Current phase
-Phase 04 implementation is committed; do not mark complete until the final CI run passes.
+## Phase 04 completion
+Phase 04 is complete. Final CI run #46895839134 passed on commit 16c4332.
+
+## Phase 05 progress
+- [x] Central typed product catalog with six illustrative products
+- [x] Category taxonomy for Audio, Phones, Wearables and Accessories
+- [x] Case-insensitive search across product name, category and descriptive tag
+- [x] Category filtering and featured/price/name sorting
+- [x] Live result count and accessible empty state
+- [x] Product cards use catalog data; 3D models remain available for supported products
+- [x] Unit and homepage interaction tests added
+- [ ] GitHub Actions typecheck, lint, tests and production build green on final Phase 05 commit

@@ -3,14 +3,6 @@ import { MotionReveal } from '../motion';
 import { ProductViewer } from '../product3d';
 import styles from './App.module.css';
 
-const products = [
-  { id: '01', name: 'Aural Studio', category: 'Wireless headphones', price: '$349', tag: 'Sound, refined', tone: 'headphones' },
-  { id: '02', name: 'Arc Phone', category: 'Smartphone', price: '$899', tag: 'Everyday, elevated', tone: 'phone' },
-  { id: '03', name: 'Tempo Watch', category: 'Smart watch', price: '$429', tag: 'Time in your hands', tone: 'watch' },
-] as const;
-
-const categories = ['Audio', 'Phones', 'Wearables', 'Accessories'];
-
 export default function App() {
   const [saved, setSaved] = useState<string[]>([]);
   const [cartCount, setCartCount] = useState(0);
