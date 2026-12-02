@@ -3,9 +3,9 @@
 All notable changes to MOTION are recorded here.
 
 ## Unreleased
-- Phase 03 Homepage/Cinematic Experience implementation: responsive storefront header, hero, categories, CSS-rendered product cards, product save state, bag counter, editorial story and journal sections.
+- Phase 03 Homepage/Cinematic Experience completed and validated by GitHub Actions run #46893307849 (commit c55e9c1): Typecheck, Lint, Tests and Production Build all passed.
+- Phase 03 delivered responsive storefront header, hero, categories, CSS-rendered product cards, product save state, bag counter, editorial story and journal sections.
 - Added homepage render and interaction tests.
-- Phase 03 CI validation pending; phase is not yet closed.
 - Phase 02 Motion & Interaction Engine validated successfully by GitHub Actions run #28 (commit 2632cc1).
 - Phase 02 fixed GSAP test environment by adding a matchMedia mock.
 - Phase 01 Foundation & Design System validated successfully in CI.
