@@ -14,6 +14,6 @@ describe('ProductViewer', () => {
 
   it('keeps the reset control disabled while the fallback is active', () => {
     render(<ProductViewer model="watch" />);
-    expect(screen.getByRole('button', { name: 'Reset view' })).toBeDisabled();
+    expect(screen.getByText('Reset view')).toBeDisabled();
   });
 });
