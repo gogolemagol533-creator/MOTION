@@ -1,12 +1,13 @@
 # MOTION — Project Status
 
 ## Current phase
-**PHASE 03 — Homepage / Cinematic Experience (implementation in progress; CI validation pending)**
+**PHASE 03 — Homepage / Cinematic Experience (complete; CI green)**
 
 ## Completed phases
 - PHASE 00 — Discovery & Project Blueprint
 - PHASE 01 — Foundation & Design System (CI green)
 - PHASE 02 — Motion & Interaction Engine (CI green, run #28)
+- PHASE 03 — Homepage / Cinematic Experience (CI green, run #46893307849)
 
 ## Phase 01 progress
 - [x] Repository and main branch verified
@@ -38,7 +39,7 @@
 - [x] Add-to-bag interaction and bag counter
 - [x] Editorial brand story and journal section
 - [x] Homepage test coverage for render and interactions
-- [ ] CI validation pending
+- [x] CI run #46893307849 passed: Typecheck, Lint, Tests, Production Build
 
 ## Current known limitations
 - Local clone/runtime is not available in this session; validations are performed through GitHub Actions.
@@ -53,8 +54,5 @@
 - API: Node.js + Express + TypeScript (later phases)
 - Data: PostgreSQL + Prisma (later phases)
 
-## Next tasks
-1. Validate Phase 03 via GitHub Actions and fix failures.
-2. Review responsive/accessibility details.
-3. Close Phase 03 only after the CI gate passes.
-4. Proceed to PHASE 04 — 3D Product Engine after approval.
+## Next phase
+PHASE 04 — 3D Product Engine.
